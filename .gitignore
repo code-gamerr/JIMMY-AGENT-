@@ -145,6 +145,11 @@ docs/superpowers/*
 # logs, and per-session caches are never artifacts of the codebase.
 .jimmy/
 
+# Runtime artifacts from landing/demo apps - SQLite databases, state files, caches, logs
+app/landing/.jimmy-run*/
+*.sqlite
+state.db
+
 # Desktop/bootstrap install marker written into the managed checkout root by the
 # bootstrap installer. It is Jimmy-managed runtime state, never a code change —
 # ignore it so `jimmy update`'s `git stash push --include-untracked` does not

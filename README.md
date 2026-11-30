@@ -157,7 +157,11 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) and [AGENTS.md](AGENTS.md).
 
 ## License
 
-MIT — see [LICENSE](LICENSE). Vendored sidecars retain upstream MIT notices:
+MIT — see [LICENSE](LICENSE).
+
+Based on [Hermes Agent](https://github.com/NousResearch/Hermes-Agent) by Nous Research.
+
+Vendored sidecars retain upstream MIT notices:
 
 - DeerFlow — [THIRD_PARTY_NOTICES_DEERFLOW.md](THIRD_PARTY_NOTICES_DEERFLOW.md), [docs/DEERFLOW_MERGE.md](docs/DEERFLOW_MERGE.md)
 - ECC — [THIRD_PARTY_NOTICES_ECC.md](THIRD_PARTY_NOTICES_ECC.md), [docs/ECC_MERGE.md](docs/ECC_MERGE.md)

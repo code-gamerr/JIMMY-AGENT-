@@ -217,4 +217,4 @@ scripts/run_tests.sh
 
 MIT — ver [LICENSE](LICENSE).
 
-Creado por [Jimmy](https://jimmy-agent.com).
+Basado en [Hermes Agent](https://github.com/NousResearch/Hermes-Agent) de Nous Research.
