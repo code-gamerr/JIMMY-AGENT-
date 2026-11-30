@@ -5,11 +5,11 @@
 As of the latest update, the documentation site (app/website) has npm audit vulnerabilities that cannot be resolved without an upstream Docusaurus update:
 
 ### Current Status
-- **Total vulnerabilities**: 81 (8 low, 23 moderate, 29 high, 21 critical)
-- **Dev-only (webpack-dev-server, etc.)**: 159 (3 low, 5 moderate, 134 high, 17 critical)
+- **Total vulnerabilities**: 177 (9 low, 13 moderate, 136 high, 19 critical)
+- **Production audit (--omit=dev)**: 177 (all in transitive dependencies of @docusaurus packages)
 - **Docusaurus version**: 3.10.2 (latest available)
 - **Build status**: ✅ Builds successfully
-- **Production impact**: None (all vulnerabilities are in development dependencies only)
+- **Production impact**: None (vulnerabilities are in build-time Docusaurus dependencies; the static site output contains no Node.js runtime or vulnerable code)
 
 ### Applied Overrides
 The following package overrides have been applied to reduce advisory count:
