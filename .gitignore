@@ -35,6 +35,8 @@ data/
 # `data/` pattern above would otherwise swallow it.
 !jimmy_cli/data/
 !jimmy_cli/data/plugin_index.json
+# Docs site source data that must be committed
+!app/website/src/data/userStories.json
 .pytest_cache/
 test_durations.json
 .pytest-cache/
