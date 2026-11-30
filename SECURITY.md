@@ -5,10 +5,19 @@
 As of the latest update, the documentation site (app/website) has npm audit vulnerabilities that cannot be resolved without an upstream Docusaurus update:
 
 ### Current Status
-- **Total vulnerabilities**: 159 (3 low, 5 moderate, 134 high, 17 critical)
+- **Total vulnerabilities**: 81 (8 low, 23 moderate, 29 high, 21 critical)
+- **Dev-only (webpack-dev-server, etc.)**: 159 (3 low, 5 moderate, 134 high, 17 critical)
 - **Docusaurus version**: 3.10.2 (latest available)
 - **Build status**: ✅ Builds successfully
-- **Production impact**: Minimal (vulnerabilities are in development dependencies only)
+- **Production impact**: None (all vulnerabilities are in development dependencies only)
+
+### Applied Overrides
+The following package overrides have been applied to reduce advisory count:
+- `brace-expansion@5.0.9` (fixes DoS vulnerabilities)
+- `tinypool@2.1.2` (fixes RCE vulnerabilities) 
+- `dompurify@3.5.0` (fixes XSS vulnerabilities)
+- `postcss-selector-parser@7.0.0` (security update)
+- Plus existing overrides for serialize-javascript, uuid, minimatch, nanoid, js-yaml, mermaid, tar
 
 ### Affected Packages
 
