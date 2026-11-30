@@ -14,12 +14,10 @@ const config: Config = {
   projectName: 'jimmy-agent',
 
   onBrokenLinks: 'warn',
+  onBrokenMarkdownLinks: 'warn',
 
   markdown: {
     mermaid: true,
-    hooks: {
-      onBrokenMarkdownLinks: 'warn',
-    },
   },
 
   i18n: {
