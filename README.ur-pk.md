@@ -256,6 +256,6 @@ scripts/run_tests.sh
 
 MIT — تفصیلات کے لیے [LICENSE](LICENSE) دیکھیں۔
 
-[نوس ریسرچ (Jimmy)](https://jimmy-agent.com) کی جانب سے تیار کردہ۔
+Nous Research کے [Hermes Agent](https://github.com/NousResearch/Hermes-Agent) پر مبنی۔
 
 </div>

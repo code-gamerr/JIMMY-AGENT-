@@ -35,6 +35,8 @@ data/
 # `data/` pattern above would otherwise swallow it.
 !jimmy_cli/data/
 !jimmy_cli/data/plugin_index.json
+# Docs site source data that must be committed
+!app/website/src/data/userStories.json
 .pytest_cache/
 test_durations.json
 .pytest-cache/
@@ -144,6 +146,11 @@ docs/superpowers/*
 # also created in-repo when an agent operates in this checkout). Plans, audit
 # logs, and per-session caches are never artifacts of the codebase.
 .jimmy/
+
+# Runtime artifacts from landing/demo apps - SQLite databases, state files, caches, logs
+app/landing/.jimmy-run*/
+*.sqlite
+state.db
 
 # Desktop/bootstrap install marker written into the managed checkout root by the
 # bootstrap installer. It is Jimmy-managed runtime state, never a code change —

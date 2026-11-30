@@ -9,6 +9,8 @@
 .cache-loader
 src/data/skills.json
 src/data/skills-meta.json
+# Allow userStories.json (required for build, not generated)
+!src/data/userStories.json
 static/llms.txt
 static/llms-full.txt
 

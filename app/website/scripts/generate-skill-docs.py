@@ -669,18 +669,21 @@ def write_sidebar(entries):
     # users land on them directly.
     tree = build_sidebar_items(entries)
 
-    skills_block: list[dict[str, Any]] = [
-        {
+    # Build skills block, filtering out empty categories to avoid Docusaurus
+    # "category has neither any subitem nor a link" errors when skills are missing
+    skills_block: list[dict[str, Any]] = []
+    if tree["bundled_categories"]:
+        skills_block.append({
             "label": "Bundled",
             "collapsed": True,
             "items": tree["bundled_categories"],
-        },
-        {
+        })
+    if tree["optional_categories"]:
+        skills_block.append({
             "label": "Optional",
             "collapsed": True,
             "items": tree["optional_categories"],
-        },
-    ]
+        })
     skills_items: list[Any] = [
         "reference/skills-catalog",
         "reference/optional-skills-catalog",

@@ -205,4 +205,4 @@ python -m pytest tests/ -q
 
 MIT — 详见 [LICENSE](LICENSE)。
 
-由 [Jimmy](https://jimmy-agent.com) 构建。
+基于 Nous Research 的 [Hermes Agent](https://github.com/NousResearch/Hermes-Agent)。
